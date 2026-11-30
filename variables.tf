@@ -1,6 +1,6 @@
 variable "env" {
     type = string
-    default = "develop"
+    default = "homol"
 }
 
 variable "vpc_name" {
