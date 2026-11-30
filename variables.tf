@@ -1,11 +1,11 @@
 variable "env" {
     type = string
-    default = "prd"
+    default = "prod"
 }
 
 variable "vpc_name" {
     type = string
-    default = "LuizXavier-tf"
+    default = "LuizRicardo-tf"
 }
 
 variable "pub_subnet_1a_name" {
