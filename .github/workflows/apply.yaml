@@ -12,11 +12,11 @@ env:
   AWS_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
 
 jobs:
-Apply:
+  Apply:
     name: 'Apply Changes'
     runs-on: ubuntu-latest
     environment: production
-   
+
     defaults:
       run:
         shell: bash
